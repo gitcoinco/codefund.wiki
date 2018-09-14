@@ -4,7 +4,7 @@
 Impressions can now be generated via an API request to the CodeFund system. You must have an admin give you API access and have an API Key generated in the view where you edit your profile (https://codefund.io/registrations/edit).
 
 ### Request
-* **Method: ** POST
+* **Method:** POST
 * **Path: ** /api/v1/impression/:property_id
 * **Request Headers: ** 
  `X-CodeFund-API-Key: tMdzNtvFN7sDmhr`
