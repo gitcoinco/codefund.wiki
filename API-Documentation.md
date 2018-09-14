@@ -5,18 +5,18 @@ Impressions can now be generated via an API request to the CodeFund system. You 
 
 ### Request
 * **Method:** POST
-* **Path: ** /api/v1/impression/:property_id
-* **Request Headers: ** 
+* **Path:** /api/v1/impression/:property_id
+* **Request Headers:** 
  `X-CodeFund-API-Key: tMdzNtvFN7sDmhr`
-* **Required Fields: ** 
+* **Required Fields:** 
  `ip_address`
-* **Optional Fields: ** 
+* **Optional Fields:** 
  `height` (browser viewport height)
  `width`  (browser viewport width)
  `user_agent` (browser user agent)
 
 ### Response
-* **Status: ** 200
+* **Status:** 200
 
 ### Example Response Body:
 `{
