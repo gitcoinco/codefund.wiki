@@ -24,6 +24,18 @@ Impressions can now be generated via an API request to the CodeFund system. You 
   "description": "Full-stack error tracking & analytics for JS developers. Try it Free! 🐛",
   "headline": "Airbrake.io",
   "large_image_url": "https://d2nhukomolqgak.cloudfront.net/216d1c7f-3dfa-47c6-8fa5-5cf605443607_airbrake-260x200.png",
+  "reason": null,
+  "images": [{
+		"height": 200,
+		"size_descriptor": "small",
+		"url": "https://d2dgtjbaa79whh.cloudfront.net/image.jpg",
+		"width": 200
+	}, {
+		"height": 200,
+		"size_descriptor": "large",
+		"url": "https://d2dgtjbaa79whh.cloudfront.net/image.jpg",
+		"width": 280
+	}],
   "link": "https://codefund.io/c/fad4f746-a8cd-4ff5-b2bf-9acbf43e937f",
   "pixel": "//codefund.io/p/fad4f746-a8cd-4ff5-b2bf-9acbf43e937f/pixel.png",
   "poweredByLink": "https://codefund.io?utm_content=a9870049-f3f2-4161-b52b-c46cf887c7f5",
