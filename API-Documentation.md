@@ -19,7 +19,7 @@ Impressions can now be generated via an API request to the CodeFund system. You 
 * **Status:** 200
 
 ### Example Response Body:
-```
+```json
 {
   "description": "Full-stack error tracking & analytics for JS developers. Try it Free! 🐛",
   "headline": "Airbrake.io",
