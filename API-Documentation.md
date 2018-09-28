@@ -46,3 +46,22 @@ Impressions can now be generated via an API request to the CodeFund system. You 
   "house_ad": false
 }
 ```
+
+If you prefer to not return a house ad when accessing the API, let us know. This can be configured on the property settings.
+
+If there are no ads to be shown, the following response will be returned:
+
+```json
+{
+    "small_image_url": "",
+    "reason": "CodeFund does not have an advertiser for you at this time",
+    "poweredByLink": "https://codefund.io?utm_content=",
+    "pixel": "",
+    "link": "",
+    "large_image_url": "",
+    "images": [],
+    "house_ad": false,
+    "headline": "",
+    "description": ""
+}
+```
